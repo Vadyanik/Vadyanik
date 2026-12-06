@@ -9,9 +9,9 @@
 ---
 
 ### 📊 System Stats
-![Rebuilds](https://img.shields.io/badge/System%20Rebuilds-609-blue?style=flat-square&logo=nixos)
-![Rebuilds Per Day](https://img.shields.io/badge/Avg%20Rebuilds%2FDay-2.05-orange?style=flat-square)
-![Last Rebuild](https://img.shields.io/badge/Last%20Update-06.12.2026%2018:07-blue?style=flat-square)
+![Rebuilds](https://img.shields.io/badge/System%20Rebuilds-610-blue?style=flat-square&logo=nixos)
+![Rebuilds Per Day](https://img.shields.io/badge/Avg%20Rebuilds%2FDay-2.06-orange?style=flat-square)
+![Last Rebuild](https://img.shields.io/badge/Last%20Update-06.12.2026%2019:54-blue?style=flat-square)
 
 ---
 
